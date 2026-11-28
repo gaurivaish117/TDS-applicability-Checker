@@ -1,0 +1,423 @@
+{
+  "project_name": "TaxShield 2025 - TDS Applicability & Compliance Engine",
+  "app_archetype": "hybrid_fullstack",
+  "theme": "light_first_with_dark_toggle",
+  "design_archetype": "SWISS & HIGH-CONTRAST + THE PERFORMANCE PRO (Fintech Precision)",
+  "law_basis": "Income Tax Act 2025 (India) Section 393 Consolidation & Tax Year 2026-27 Schedules",
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#0284C7",
+          "error": "#DC2626",
+          "success": "#16A34A",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "border": "#E2E8F0",
+          "highlight": "#F0FDF4"
+        }
+      },
+      {
+        "name": "card_elevated",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "result_applicable_banner",
+        "kind": "solid",
+        "bg": "#FEF2F2",
+        "on_bg": "#991B1B",
+        "on_bg_muted": "#B91C1C",
+        "roles": {
+          "badge_bg": "#FEE2E2",
+          "badge_text": "#7F1D1D"
+        }
+      },
+      {
+        "name": "result_exempt_banner",
+        "kind": "solid",
+        "bg": "#F0FDF4",
+        "on_bg": "#166534",
+        "on_bg_muted": "#15803D",
+        "roles": {
+          "badge_bg": "#DCFCE7",
+          "badge_text": "#14532D"
+        }
+      },
+      {
+        "name": "inverse_dark",
+        "kind": "solid",
+        "bg": "#0B132B",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "border": "#1E293B",
+          "accent_glow": "#38BDF8"
+        }
+      },
+      {
+        "name": "admin_header_panel",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#CBD5E1"
+      },
+      {
+        "name": "hero",
+        "kind": "glass",
+        "contrast_against": "#0F172A",
+        "guarantee": "scrim: bg-white/90 backdrop-blur-xl border border-slate-200/80 shadow-sm",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#0369A1",
+          "error": "#B91C1C",
+          "success": "#15803D"
+        }
+      }
+    ],
+    "accent": "#0F766E",
+    "on_accent": "#FFFFFF",
+    "accent_secondary": "#0284C7",
+    "on_accent_secondary": "#FFFFFF",
+    "status": {
+      "applicable": "#DC2626",
+      "exempt": "#16A34A",
+      "conditional": "#D97706",
+      "pan_absent_penalty": "#9333EA"
+    }
+  },
+  "typography": {
+    "font_heading": "'Outfit Variable', sans-serif",
+    "font_body": "'IBM Plex Sans', sans-serif",
+    "font_mono": "'JetBrains Mono Variable', monospace",
+    "font_import": "@import '@fontsource-variable/outfit'; @import '@fontsource/ibm-plex-sans'; @import '@fontsource-variable/jetbrains-mono';",
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headings_tracking": "tracking-tight",
+      "overline_tracking": "tracking-[0.18em] uppercase text-xs font-semibold",
+      "numbers_mono": "font-mono font-medium tracking-tight"
+    }
+  },
+  "entry_surfaces": {
+    "/": "split hero & assessment engine — high-impact statutory banner & preset quick-loader left, stepped transaction intake & live statutory compliance card right",
+    "/admin": "PIN-gated advisor security barrier with numerical pinpad and statutory audit verification",
+    "/admin/dashboard": "high-density analytics grid — aggregate audit telemetry, section distribution bar charts, and interactive multi-filtered client inquiry table",
+    "/rules": "searchable repository of Section 393(1), 393(2), 393(3) statutory rules, thresholds, 4-digit ITD payment codes and Form 141/Form 26Q mapping"
+  },
+  "grids_and_layouts": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "stepper_grid": "grid grid-cols-1 lg:grid-cols-12 gap-8 items-start",
+    "form_col": "lg:col-span-7 space-y-6",
+    "result_col": "lg:col-span-5 sticky top-24 space-y-6",
+    "admin_stat_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4",
+    "bento_features": "grid grid-cols-1 md:grid-cols-3 gap-6"
+  },
+  "image_urls": [
+    {
+      "category": "hero_illustration_context",
+      "description": "Tax consultant review office desk with financial charts and audit materials",
+      "url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwzfHx0YXglMjBjb25zdWx0YW50JTIwb2ZmaWNlJTIwZmluYW5jZSUyMGFkdmlzb3J8ZW58MHx8fHwxNzk1NzY1MzMwfDA&ixlib=rb-4.1.0&q=85",
+      "placement": "Landing hero backdrop with subtle overlay and advice testimonial card"
+    },
+    {
+      "category": "advisor_audit_context",
+      "description": "Financial advisor using tablet for tax analytics and client ledger review",
+      "url": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHx0YXglMjBjb25zdWx0YW50JTIwb2ZmaWNlJTIwZmluYW5jZSUyMGFkdmlzb3J8ZW58MHx8fHwxNzk1NzY1MzMwfDA&ixlib=rb-4.1.0&q=85",
+      "placement": "Admin portal login banner and audit trust badge"
+    }
+  ],
+  "transaction_types_coverage_it_act_2025": [
+    {
+      "code": "1023",
+      "category": "contractor_indiv_huf",
+      "label": "Contractor / Work Contract (Individual / HUF Payee)",
+      "section_2025": "Section 393(1) Table Sl. No. 6(i)",
+      "old_section_reference": "Earlier Sec 194C",
+      "threshold_single": 30000,
+      "threshold_aggregate": 100000,
+      "standard_rate_percent": 1.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q (Business) / Form 141 (Specified Individual)",
+      "due_date_rule": "7th of following month (30th April for March)"
+    },
+    {
+      "code": "1024",
+      "category": "contractor_company_firm",
+      "label": "Contractor / Work Contract (Company / Partnership / LLP)",
+      "section_2025": "Section 393(1) Table Sl. No. 6(i)",
+      "old_section_reference": "Earlier Sec 194C",
+      "threshold_single": 30000,
+      "threshold_aggregate": 100000,
+      "standard_rate_percent": 2.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1027",
+      "category": "professional_fees",
+      "label": "Professional Services / Fees for Professional Services",
+      "section_2025": "Section 393(1) Table Sl. No. 6(iii)",
+      "old_section_reference": "Earlier Sec 194J(1)",
+      "threshold_single": 50000,
+      "threshold_aggregate": 50000,
+      "standard_rate_percent": 10.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q / Form 141",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1026",
+      "category": "technical_call_centre",
+      "label": "Technical Services / Royalty / Call Centre Operations",
+      "section_2025": "Section 393(1) Table Sl. No. 6(iii)",
+      "old_section_reference": "Earlier Sec 194J(1)",
+      "threshold_single": 50000,
+      "threshold_aggregate": 50000,
+      "standard_rate_percent": 2.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1009",
+      "category": "rent_immovable_property",
+      "label": "Rent for Land, Building or Furniture",
+      "section_2025": "Section 393(1) Table Sl. No. 2(ii)",
+      "old_section_reference": "Earlier Sec 194-I(b) / 194-IB",
+      "threshold_monthly": 50000,
+      "threshold_aggregate": 240000,
+      "standard_rate_percent": 10.0,
+      "individual_non_audit_rate_percent": 2.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q (Corporate) or Form 141 (Challan-cum-statement)",
+      "due_date_rule": "7th of next month or 30 days from end of month for Form 141"
+    },
+    {
+      "code": "1008",
+      "category": "rent_plant_machinery",
+      "label": "Rent for Plant, Machinery or Equipment",
+      "section_2025": "Section 393(1) Table Sl. No. 2(ii)",
+      "old_section_reference": "Earlier Sec 194-I(a)",
+      "threshold_monthly": 50000,
+      "threshold_aggregate": 240000,
+      "standard_rate_percent": 2.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1015",
+      "category": "commission_brokerage",
+      "label": "Commission or Brokerage",
+      "section_2025": "Section 393(1) Table Sl. No. 4",
+      "old_section_reference": "Earlier Sec 194H",
+      "threshold_aggregate": 20000,
+      "standard_rate_percent": 2.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1035",
+      "category": "purchase_of_goods",
+      "label": "Purchase of Goods (Buyer Turnover > ₹10 Cr)",
+      "section_2025": "Section 393(1) Table Sl. No. 8",
+      "old_section_reference": "Earlier Sec 194Q",
+      "threshold_aggregate": 5000000,
+      "standard_rate_percent": 0.1,
+      "no_pan_rate_percent": 5.0,
+      "applicable_form": "Form 26Q",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1031",
+      "category": "immovable_property_sale",
+      "label": "Purchase of Immovable Property (Other than agricultural land)",
+      "section_2025": "Section 393(1) Table Sl. No. 7",
+      "old_section_reference": "Earlier Sec 194-IA",
+      "threshold_aggregate": 5000000,
+      "standard_rate_percent": 1.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 141 (Challan-cum-statement)",
+      "due_date_rule": "30 days from end of deduction month"
+    },
+    {
+      "code": "1001",
+      "category": "interest_securities_banks",
+      "label": "Interest on Securities / Other Bank Interest",
+      "section_2025": "Section 393(1) Table Sl. No. 1",
+      "old_section_reference": "Earlier Sec 194A / 193",
+      "threshold_general": 50000,
+      "threshold_senior_citizen": 100000,
+      "standard_rate_percent": 10.0,
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 26Q",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1040",
+      "category": "ecommerce_participant",
+      "label": "E-Commerce Operator payment to E-Commerce Participant",
+      "section_2025": "Section 393(1) Table Sl. No. 9",
+      "old_section_reference": "Earlier Sec 194-O",
+      "threshold_aggregate": 500000,
+      "standard_rate_percent": 0.1,
+      "no_pan_rate_percent": 5.0,
+      "applicable_form": "Form 26Q",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "2001",
+      "category": "non_resident_payments",
+      "label": "Payments to Non-Resident / Foreign Company (Any Sum Chargeable)",
+      "section_2025": "Section 393(2) Non-Resident Table",
+      "old_section_reference": "Earlier Sec 195",
+      "threshold_aggregate": 0,
+      "standard_rate_percent": 20.0,
+      "dtaa_relief_note": "Rates in force / DTAA rate with Tax Residency Certificate (TRC) + Form 10F",
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 27Q + Form 15CA/CB",
+      "due_date_rule": "7th of following month"
+    },
+    {
+      "code": "1050",
+      "category": "salary_income",
+      "label": "Salary Income (Section 392 / Slab Rates)",
+      "section_2025": "Section 392 (Salaries under ITA 2025)",
+      "old_section_reference": "Earlier Sec 192",
+      "threshold_aggregate": 300000,
+      "standard_rate_percent": "Average Income Tax Slab Rate (New Tax Regime Default)",
+      "no_pan_rate_percent": 20.0,
+      "applicable_form": "Form 24Q",
+      "due_date_rule": "7th of following month"
+    }
+  ],
+  "key_features_to_implement": {
+    "feature_1_multi_step_checker": {
+      "name": "Intelligent Statutory Multi-Step Intake",
+      "steps": [
+        "1. Payer Identity (Individual/HUF non-audit, Business/Audit Entity, Govt, Foreign Company)",
+        "2. Payee Profile & PAN (Resident, Non-Resident, PAN Available, Inoperative/Absent PAN, 206AB Non-filer check)",
+        "3. Transaction Specifics (Nature of payment, Transaction Amount ₹, Previous Cumulative FY Amount ₹, Date of invoice/payment)",
+        "4. Special exemptions (Lower deduction cert under s.397, Section 393(1) Threshold exemption toggle)"
+      ],
+      "presets_quick_loader": [
+        "Freelance Software Developer Bill (₹85,000)",
+        "Office Rent by Private Ltd (₹75,000/mo)",
+        "Purchase of Raw Material (₹65,00,000)",
+        "Ad Agency Commission (₹45,000)",
+        "Buying Flat/Property (₹80,00,000)",
+        "Consultant without PAN (₹1,20,000)"
+      ]
+    },
+    "feature_2_result_card": {
+      "name": "Live Statutory Applicability & Action Card",
+      "fields_displayed": [
+        "Status Banner: Applicable (Red/Amber) vs Exempt (Green)",
+        "Section Citation: Section 393(1) Table reference & ITD 4-digit payment code",
+        "Threshold Analysis: Progress bar showing Current + Previous vs statutory limit",
+        "Calculated TDS Amount in ₹ (with breakdown: Base Tax, Cess/Surcharge if applicable)",
+        "Net Amount Payable to Payee",
+        "Form & Return Type: Form 26Q / Form 141 (New Challan-cum-statement) / Form 27Q",
+        "Compliance Calendar: Deposit Due Date (7th of next month) & Quarterly Return Due Date",
+        "Statutory Reasoning Bullets: Plain-language legal justification under ITA 2025",
+        "Action Buttons: 'Log to Advisor Audit Trail', 'Download Compliance Memo (PDF/Print)', 'Copy Summary'"
+      ]
+    },
+    "feature_3_advisor_admin": {
+      "name": "Advisor Audit & Client Log Center",
+      "security": "Advisor PIN Protected (Default PIN: 4892 or customizable in UI)",
+      "capabilities": [
+        "Real-time audit log of all client-run TDS checks saved to backend MongoDB",
+        "Live aggregate statistics: Total Checks, Total TDS Value Identified, Most Frequent Sections, At-Risk High Value Checks (>₹50L)",
+        "Advanced Filter & Search: By Client Name/Ref, Section 393 Code, Date Range, Status (Applicable/Exempt)",
+        "Export to CSV / Excel for CA working paper documentation",
+        "One-click Client advisory memo generator"
+      ]
+    },
+    "feature_4_rules_explorer": {
+      "name": "Interactive ITA 2025 TDS Rate Master",
+      "capabilities": [
+        "Full interactive matrix of all ITA 2025 section 393 items",
+        "Comparison tool: Old ITA 1961 section vs New ITA 2025 section & 4-digit code",
+        "Search filter by keyword, rate, or form"
+      ]
+    }
+  },
+  "interactive_components": {
+    "currency_input": {
+      "format": "Indian Numbering Format (e.g., ₹50,00,000 / Lakhs / Crores helpers)",
+      "chips": ["₹25,000", "₹50,000", "₹1,00,000", "₹5,00,000", "₹50,00,000", "₹1,00,00,000"]
+    },
+    "status_pills": {
+      "applicable": "bg-rose-100 text-rose-800 border-rose-200 dark:bg-rose-950/50 dark:text-rose-300",
+      "exempt": "bg-emerald-100 text-emerald-800 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300",
+      "higher_rate_pan": "bg-purple-100 text-purple-800 border-purple-200 dark:bg-purple-950/50 dark:text-purple-300"
+    }
+  },
+  "data_testid_manifest": {
+    "nav_brand": "brand-logo-link",
+    "nav_checker_link": "nav-checker-tab",
+    "nav_rules_link": "nav-rules-tab",
+    "nav_admin_link": "nav-admin-tab",
+    "preset_button_prefix": "preset-example-",
+    "input_payer_type": "select-payer-type",
+    "input_payee_type": "select-payee-type",
+    "input_nature_payment": "select-payment-nature",
+    "input_has_pan": "switch-has-pan",
+    "input_transaction_amount": "input-transaction-amount",
+    "input_aggregate_amount": "input-aggregate-amount",
+    "input_client_name": "input-client-name",
+    "btn_check_applicability": "btn-calculate-tds",
+    "btn_reset_form": "btn-reset-form",
+    "result_card_container": "result-applicability-card",
+    "result_status_badge": "result-status-badge",
+    "result_tds_amount": "result-tds-amount-value",
+    "result_net_payable": "result-net-payable-value",
+    "result_section_code": "result-section-code",
+    "btn_save_audit_log": "btn-save-audit-log",
+    "btn_print_memo": "btn-print-memo",
+    "admin_pin_input": "admin-pin-input",
+    "admin_pin_submit": "admin-pin-submit-button",
+    "admin_audit_table": "admin-audit-table",
+    "admin_filter_search": "admin-filter-search",
+    "admin_export_csv": "admin-export-csv-button"
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "architecture_alignment": "farm-ts template: Backend FastAPI in /app/backend/server.py and frontend React in /app/frontend/src",
+    "api_endpoints": [
+      "POST /api/tds/calculate - validates and calculates TDS applicability under Section 393 ITA 2025",
+      "POST /api/audit/log - records client inquiry into MongoDB collection 'tds_audit_logs'",
+      "GET /api/audit/logs - queries logged transactions with filters (admin auth protected via PIN header/token)",
+      "GET /api/audit/stats - returns summary statistics for advisor dashboard",
+      "GET /api/rules/master - returns full ITA 2025 Section 393 reference table"
+    ],
+    "number_formatting": "Always format Indian currency using Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 })",
+    "responsive_rules": "Mobile-first: Stepper collapses to vertical cards, Result card renders sticky on desktop but auto-scrolls into view smoothly on mobile upon calculation",
+    "animations": "Subtle framer-motion entrance for calculation card transition, number count-up on TDS calculated amount, micro-scale hover on presets"
+  }
+}
