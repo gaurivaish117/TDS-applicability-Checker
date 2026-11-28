@@ -1,7 +1,7 @@
-// Typed fetch layer over the FastAPI backend. Base is the relative "/api" prefix so the
-// same code works in dev (Vite proxies /api → :8001) and behind a single origin in
-// prod.
-const BASE = "/api";
+// Base is the relative "/api" prefix (works with Vite proxy in dev and Vercel rewrites in prod).
+// Alternatively, if VITE_API_URL is defined, it will point directly to the backend.
+const envApiUrl = (import.meta.env.VITE_API_URL as string | undefined)?.trim();
+const BASE = envApiUrl ? `${envApiUrl.replace(/\/+$/, "")}/api` : "/api";
 
 // Fields are declared, not constructor parameter properties: tsconfig sets
 // erasableSyntaxOnly, which rejects `constructor(readonly status: number)`.
@@ -25,6 +25,7 @@ async function request<T>(method: string, path: string, body?: JsonBody): Promis
     method,
     headers: body === undefined ? undefined : { "Content-Type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body),
+    credentials: "include",
   });
 
   // FastAPI reports request-validation failures as 422 with a {detail: [...]} body.
