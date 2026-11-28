@@ -123,7 +123,6 @@ className="mt-1.5 font-heading text-lg font-semibold leading-snug">
          <span
            data-testid="result-no-pan-flag"
              className="shrink-0
-<PARSED TEXT FOR PAGE: 43 / 50>
 rounded-full border border-purple-200 bg-purple-100 px-2 py-0.5 text-xs font-semibold text-
 purple-800"
            >
@@ -267,7 +266,6 @@ className="text-[11px] font-semibold uppercase tracking-[0.18em] text-amber-700"
 in mind</p>
            <ul data-testid="result-notes-list" className="mt-1.5 space-y-1">
 
-<PARSED TEXT FOR PAGE: 44 / 50>
 {r.notes.map((x, i) => (
             <li key={i} className="text-xs leading-relaxed text-
 amber-900">

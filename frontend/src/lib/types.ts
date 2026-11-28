@@ -141,7 +141,6 @@ export const PAYER_LABELS: Record<PayerType, string> =
 
 individual_huf_audit: "Individual / HUF — turnover above audit limits",
  company:
-<PARSED TEXT FOR PAGE: 42 / 50>
 "Company",
  firm_llp: "Partnership firm / LLP",
  trust_aop: "Trust / AOP / BOI /

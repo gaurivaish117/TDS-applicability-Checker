@@ -36,10 +36,7 @@ return (
              <SiteHeader />
 
 <main className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-                <div
-className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-
-<PARSED TEXT FOR PAGE: 49 / 50>
+                <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
 <div className="max-w-2xl">
                <p className="text-xs font-semibold uppercase
 tracking-[0.18em] text-teal">Reference</p>

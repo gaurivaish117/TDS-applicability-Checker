@@ -12,9 +12,7 @@ import { Input } from
 "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger,
 SelectValue } from "@/components/ui/select";
-import { Sheet, SheetContent,
-<PARSED TEXT FOR PAGE: 45 / 50>
-SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import
 { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from
 "@/components/ui/table";
@@ -149,7 +147,6 @@ function Dashboard() {
 useQueryClient();
  const [q, setQ] = useState("");
  const [status, setStatus] =
-<PARSED TEXT FOR PAGE: 46 / 50>
 useState("all");
  const [selected, setSelected] = useState<TdsCheck | null>(null);
 
@@ -274,7 +271,6 @@ className="mt-3 h-52">
                         <BarChart
 data={s.by_nature} layout="vertical" margin={{ left: 0, right: 12 }}>
                 <XAxis
-<PARSED TEXT FOR PAGE: 47 / 50>
 type="number" hide allowDecimals={false} />
                    <YAxis type="category"
 dataKey="label" width={150} tick={{ fontSize: 11, fill: "#475569" }} axisLine={false}
@@ -384,7 +380,6 @@ text-[10px] font-semibold text-purple-800">No PAN</span>}
 <TableCell className="max-w-48 whitespace-normal font-mono text-xs text-
 slate-600">{c.result.section_2025}</TableCell>
                  <TableCell className="text-
-<PARSED TEXT FOR PAGE: 48 / 50>
 right font-mono text-sm font-medium">{inr(c.result.tds_amount)}</TableCell>
 
 </TableRow>

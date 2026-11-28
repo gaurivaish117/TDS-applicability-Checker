@@ -86,3 +86,9 @@ android-sdk/
 
 # overlay black-box crash/user-report dumps — session data, never history
 **/.emergent/recordings/
+
+# Environment and sensitive credentials
+.env
+.env.*
+*.env
+atlas-credentials.env

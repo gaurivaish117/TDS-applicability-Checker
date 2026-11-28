@@ -19,7 +19,6 @@ element={<Checker />} />
 
 <Route path="/admin" element={<Admin />} />
            <Route path="*" element={<Checker
-<PARSED TEXT FOR PAGE: 50 / 50>
 />} />
     </Routes>
       <Toaster richColors />
