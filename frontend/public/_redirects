@@ -1,0 +1,2 @@
+/api/*  https://tds-applicability-checker-1.onrender.com/api/:splat  200
+/*      /index.html                                                  200

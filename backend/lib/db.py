@@ -4,6 +4,7 @@ import logging
 import os
 from pathlib import Path
 
+import certifi
 from dotenv import load_dotenv
 from motor.motor_asyncio import AsyncIOMotorClient
 from pymongo import ASCENDING, DESCENDING, IndexModel
@@ -11,7 +12,11 @@ from pymongo import ASCENDING, DESCENDING, IndexModel
 load_dotenv(Path(__file__).parent.parent / ".env")
 
 mongo_url = os.environ.get("MONGO_URL") or os.environ.get("MONGODB_URI") or "mongodb://localhost:27017"
-client = AsyncIOMotorClient(mongo_url)
+client_kwargs = {}
+if "mongodb+srv://" in mongo_url or "tls=true" in mongo_url.lower():
+    client_kwargs["tlsCAFile"] = certifi.where()
+
+client = AsyncIOMotorClient(mongo_url, **client_kwargs)
 db_name = os.environ.get("DB_NAME", "tds_checker")
 db = client[db_name]
 
