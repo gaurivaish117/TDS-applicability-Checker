@@ -24,12 +24,12 @@ export default function SiteHeader() {
           </span>
         </Link>
         <nav className="flex items-center gap-1">
-          {links.map((link) => (
+          {links.map((l) => (
             <NavLink
-              key={link.to}
-              to={link.to}
-              end={link.to === "/"}
-              data-testid={link.testid}
+              key={l.to}
+              to={l.to}
+              end={l.to === "/"}
+              data-testid={l.testid}
               className={({ isActive }) =>
                 cn(
                   "rounded-md px-3 py-2 text-sm font-medium transition-colors duration-200",
@@ -39,7 +39,7 @@ export default function SiteHeader() {
                 )
               }
             >
-              {link.label}
+              {l.label}
             </NavLink>
           ))}
         </nav>

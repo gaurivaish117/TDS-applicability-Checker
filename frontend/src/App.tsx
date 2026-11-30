@@ -4,7 +4,7 @@ import Checker from "@/pages/Checker";
 import Rules from "@/pages/Rules";
 import Admin from "@/pages/Admin";
 
-// One Route per page in src/pages; BrowserRouter wraps App in main.tsx.
+// One <Route> per page in src/pages; BrowserRouter already wraps this in main.tsx.
 export default function App() {
   return (
     <>
