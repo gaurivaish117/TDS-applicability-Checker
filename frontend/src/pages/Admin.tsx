@@ -29,8 +29,7 @@ AdminSession, type AdminStats, type CheckStatus, type TdsCheck } from "@/lib/typ
 
 
 const STATUS_CHIP: Record<CheckStatus, string> = {
- applicable: "bg-rose-100 text-
-rose-800 border-rose-200",
+ applicable: "bg-rose-100 text-rose-800 border-rose-200",
  not_applicable: "bg-emerald-100 text-emerald-800 border-
 emerald-200",
  review: "bg-amber-100 text-amber-800 border-amber-200",
